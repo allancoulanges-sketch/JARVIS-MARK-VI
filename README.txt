@@ -1,0 +1,3 @@
+JARVIS MARK VI HYBRID OPTIMIZED v6.1
+Extraire tous les fichiers, publier à la racine d’un dépôt GitHub Pages public, activer Pages main / (root), ouvrir le site HTTPS dans Chrome Android et ajouter à l’écran d’accueil.
+Par défaut les commandes complexes sont copiées, puis ouvrir ChatGPT et coller. Aucune API. Le modèle local facultatif exige WebGPU et un téléchargement important. Les rappels et Hey Jarvis exigent une application ouverte. Le navigateur peut utiliser un service vocal distant. Données locales non chiffrées; export JSON disponible, pas de restauration intégrée. Ne pas publier de données privées.
